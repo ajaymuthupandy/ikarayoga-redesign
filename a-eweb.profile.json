@@ -1,0 +1,16 @@
+{
+  "site": "ikarayoga",
+  "originalUrl": "https://www.ikarayoga.com",
+  "originalDomain": "ikarayoga.com",
+  "siteType": "single-page",
+  "industry": "yoga-studio",
+  "fonts": { "logoFont": "Antic Didone", "allowed": ["Antic Didone"], "maxFamilies": 1 },
+  "colours": { "brand": ["#588BAE", "#E1D9CB"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#100 Coastal Minimalism", "supporting": ["#16 3D / Spatial UI"], "layout": ["#62 Asymmetric Grid"], "interaction": ["#72 Scroll-Triggered Animation", "#19 Generative / Procedural (3D wave field from logo)", "3D tilt cards"] },
+  "notes": ["User asked for 3D + interactive + scroll-trigger animation; sticky header so nav lands under it."]
+}
